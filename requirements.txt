@@ -1,0 +1,13 @@
+# Azure AI Services
+azure-ai-formrecognizer==3.3.2
+azure-search-documents==11.4.0
+
+# HTTP & Environment
+requests==2.31.0
+python-dotenv==1.0.1
+
+# ML & Data
+scikit-learn==1.4.2
+pandas==2.2.2
+numpy==1.26.4
+joblib==1.4.2
