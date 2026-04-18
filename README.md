@@ -8,9 +8,12 @@ End-to-end AI pipeline for insurance claim processing using Azure services.
 ## File Structure
 
 ```
-part1_document_intelligence.py   → Part 1: Extract data from claim forms
-part2_ai_search.py               → Part 2: Azure AI Search index + queries
-part3_ml_model_and_pipeline.py   → Part 3+4+5+Final: ML model, deployment, MLOps, end-to-end
+part1_document_intelligence.py   → Part 1: Extract data from insurance claim forms
+part2_ai_search.py               → Part 2: Azure AI Search index + semantic queries
+part3_ml_training.py             → Part 3: Train fraud detection ML model
+part4_model_deployment.py        → Part 4: Model deployment + prediction API
+part5_mlops_monitoring.py        → Part 5: MLOps, data drift detection, pipeline automation
+part6_end_to_end_pipeline.py     → Part 6: Final integration — full end-to-end flow
 requirements.txt                 → Python dependencies
 README.md                        → This file
 .env                             → API keys and endpoints (create this — never commit)
